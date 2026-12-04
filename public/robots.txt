@@ -1,0 +1,6 @@
+# robots.txt for https://jesuschristapp.live
+# Allow everything (this site has no private or API paths).
+User-agent: *
+Allow: /
+
+Sitemap: https://jesuschristapp.live/sitemap.xml

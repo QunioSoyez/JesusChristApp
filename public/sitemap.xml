@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap for https://jesuschristapp.live. Hand-maintained: add a line for each new page, history entry or prayer topic. -->
+<!-- Left out on purpose: /bible/<book> pages (same text as many other sites) and /bible/<book>/<chapter> (redirects). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main pages -->
+  <url><loc>https://jesuschristapp.live/</loc></url>
+  <url><loc>https://jesuschristapp.live/about</loc></url>
+  <url><loc>https://jesuschristapp.live/bible</loc></url>
+  <url><loc>https://jesuschristapp.live/bible/versions</loc></url>
+  <url><loc>https://jesuschristapp.live/churches</loc></url>
+  <url><loc>https://jesuschristapp.live/history</loc></url>
+  <url><loc>https://jesuschristapp.live/history/life-of-jesus</loc></url>
+  <url><loc>https://jesuschristapp.live/next-steps</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer</loc></url>
+  <url><loc>https://jesuschristapp.live/privacy</loc></url>
+  <url><loc>https://jesuschristapp.live/references</loc></url>
+  <url><loc>https://jesuschristapp.live/licenses</loc></url>
+  <!-- History (src/data/history.ts) -->
+  <url><loc>https://jesuschristapp.live/history/archaeology</loc></url>
+  <url><loc>https://jesuschristapp.live/history/nativity</loc></url>
+  <url><loc>https://jesuschristapp.live/history/nazareth</loc></url>
+  <url><loc>https://jesuschristapp.live/history/baptism-site</loc></url>
+  <url><loc>https://jesuschristapp.live/history/cana</loc></url>
+  <url><loc>https://jesuschristapp.live/history/sea-of-galilee</loc></url>
+  <url><loc>https://jesuschristapp.live/history/capernaum</loc></url>
+  <url><loc>https://jesuschristapp.live/history/magdala</loc></url>
+  <url><loc>https://jesuschristapp.live/history/bethsaida</loc></url>
+  <url><loc>https://jesuschristapp.live/history/chorazin</loc></url>
+  <url><loc>https://jesuschristapp.live/history/beatitudes</loc></url>
+  <url><loc>https://jesuschristapp.live/history/caesarea-philippi</loc></url>
+  <url><loc>https://jesuschristapp.live/history/mount-tabor</loc></url>
+  <url><loc>https://jesuschristapp.live/history/jericho</loc></url>
+  <url><loc>https://jesuschristapp.live/history/bethany</loc></url>
+  <url><loc>https://jesuschristapp.live/history/mount-of-olives</loc></url>
+  <url><loc>https://jesuschristapp.live/history/gethsemane</loc></url>
+  <url><loc>https://jesuschristapp.live/history/bethesda</loc></url>
+  <url><loc>https://jesuschristapp.live/history/temple-mount</loc></url>
+  <url><loc>https://jesuschristapp.live/history/holy-sepulchre</loc></url>
+  <url><loc>https://jesuschristapp.live/history/pilate-stone</loc></url>
+  <url><loc>https://jesuschristapp.live/history/caiaphas-ossuary</loc></url>
+  <url><loc>https://jesuschristapp.live/history/galilee-boat</loc></url>
+  <url><loc>https://jesuschristapp.live/history/magdala-stone</loc></url>
+  <url><loc>https://jesuschristapp.live/history/siloam</loc></url>
+  <url><loc>https://jesuschristapp.live/history/temple-warning</loc></url>
+  <url><loc>https://jesuschristapp.live/history/herodium</loc></url>
+  <url><loc>https://jesuschristapp.live/history/isaiah-scroll</loc></url>
+  <url><loc>https://jesuschristapp.live/history/p52</loc></url>
+  <!-- Prayer topics (src/data/prayers.ts) -->
+  <url><loc>https://jesuschristapp.live/prayer/following-jesus</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/gratitude</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/forgiveness</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/guidance</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/difficult-times</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/fear-and-worry</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/grief</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/healing</loc></url>
+  <url><loc>https://jesuschristapp.live/prayer/morning-evening</loc></url>
+</urlset>
